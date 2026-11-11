@@ -5,6 +5,7 @@
   --color-paper: #efefe7;
   --color-ink: #172416;
   --font-sans: Arial, Helvetica, sans-serif;
+  --font-coolvetica: Coolvetica, Arial, Helvetica, sans-serif;
 }
 
 @layer base {
