@@ -1,0 +1,57 @@
+import ImagePlaceholder from '../../../shared/components/ImagePlaceholder.jsx'
+import SectionHeading from '../../../shared/components/SectionHeading.jsx'
+import TextLink from '../../../shared/components/TextLink.jsx'
+import { featuredCopy, introCopy } from '../../../data/homePage.js'
+
+function ProjectCard({ category, variant = 'project', description = false, className = '' }) {
+  return (
+    <article className={`relative isolate flex min-h-[325px] items-center overflow-hidden rounded-xl bg-[#4a4a48] max-[800px]:min-h-[270px] max-[560px]:min-h-[230px] max-[560px]:rounded-[9px] ${className}`}>
+      <div className="absolute inset-0 -z-10">
+        <ImagePlaceholder label={`${category} project`} variant={variant} className="h-full w-full" />
+      </div>
+      <span className="absolute -left-[5%] -top-[11%] -z-[1] select-none font-serif text-[clamp(160px,22vw,310px)] italic leading-none tracking-[-0.13em] text-black/50" aria-hidden="true">
+        sample
+      </span>
+      <span className="relative ml-[62px] text-[34px] font-normal tracking-[-0.04em] text-white/70 max-[560px]:ml-6 max-[560px]:text-2xl">
+        {category}
+      </span>
+      {description && (
+        <p className="absolute bottom-[25px] left-[62px] m-0 w-[min(580px,62%)] text-[13px] leading-[1.4] text-white/75 max-[560px]:bottom-[43px] max-[560px]:left-6 max-[560px]:w-[calc(100%-48px)] max-[560px]:text-[10px]">
+          {featuredCopy}
+        </p>
+      )}
+      <TextLink href="#contact" className="absolute bottom-[27px] right-[34px] max-[560px]:bottom-4 max-[560px]:right-[18px] max-[560px]:text-xs">
+        view work
+      </TextLink>
+    </article>
+  )
+}
+
+function WorksSection() {
+  return (
+    <section className="border-t border-white/20 bg-[#101a0c] px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
+      <div className="mb-[95px] grid grid-cols-2 items-center gap-x-[52px] max-[800px]:mb-[65px] max-[800px]:gap-5 max-[560px]:mb-12 max-[560px]:block">
+        <SectionHeading
+          title="EXPLORE"
+          script="my"
+          className="col-start-1 row-start-1 justify-self-start text-paper max-[560px]:inline-block"
+          titleClassName="text-[clamp(54px,6vw,84px)] max-[560px]:text-5xl"
+          scriptClassName="absolute -top-[0.16em] left-[4.2em] text-[0.7em] leading-none max-[560px]:left-[4.15em] max-[560px]:text-[0.65em]"
+        />
+        <span className="col-start-1 row-start-2 ml-[2.25em] text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.82] tracking-[-0.065em] text-white/65 max-[560px]:my-[-2px] max-[560px]:mb-6 max-[560px]:ml-[1.5em] max-[560px]:block max-[560px]:text-5xl">
+          WORKS
+        </span>
+        <p className="col-start-2 row-span-2 row-start-1 m-0 max-w-[570px] justify-self-end text-sm leading-[1.45] text-white/75 max-[800px]:text-[13px] max-[560px]:text-xs">
+          {introCopy}
+        </p>
+      </div>
+      <div className="grid gap-5 max-[560px]:gap-[13px]">
+        <ProjectCard category="MARLOWE" variant="project-featured" description />
+        <ProjectCard category="VFX" variant="project-secondary" />
+        <ProjectCard category="CFX" variant="project-secondary" />
+      </div>
+    </section>
+  )
+}
+
+export default WorksSection
