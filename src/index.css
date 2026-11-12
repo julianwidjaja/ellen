@@ -2,9 +2,9 @@
 
 @theme {
   --color-forest: #071306;
-  --color-paper: #efefe7;
+  --color-paper: #F0E9DB;
   --color-ink: #172416;
-  --font-sans: Arial, Helvetica, sans-serif;
+  --font-sans: Coolvetica, Arial, Helvetica, sans-serif;
   --font-coolvetica: Coolvetica, Arial, Helvetica, sans-serif;
 }
 
@@ -26,6 +26,50 @@
     min-width: 320px;
     min-height: 100vh;
     margin: 0;
+    color: #F0E9DB;
+    font-family: Coolvetica, Arial, Helvetica, sans-serif;
+  }
+}
+
+.hero-flip-container {
+  perspective: 1200px;
+}
+
+.hero-flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.hero-flip-face {
+  position: absolute;
+  inset: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.hero-flip-back {
+  visibility: hidden;
+  transform: rotateY(180deg);
+}
+
+.hero-flip-container:hover .hero-flip-inner,
+.hero-flip-container:focus-within .hero-flip-inner,
+.hero-flip-container.is-flipped .hero-flip-inner {
+  transform: rotateY(180deg);
+}
+
+.hero-flip-container:hover .hero-flip-back,
+.hero-flip-container:focus-within .hero-flip-back,
+.hero-flip-container.is-flipped .hero-flip-back {
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-flip-inner {
+    transition: none;
   }
 }
 
