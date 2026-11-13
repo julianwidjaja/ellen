@@ -29,7 +29,7 @@ function ProjectCard({ category, variant = 'project', description = false, class
 
 function WorksSection() {
   return (
-    <section className="border-t border-white/20 bg-[#101a0c] px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
+    <section className="relative border-t border-white/20 bg-transparent px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
       <div className="mb-[95px] grid grid-cols-2 items-center gap-x-[52px] max-[800px]:mb-[65px] max-[800px]:gap-5 max-[560px]:mb-12 max-[560px]:block">
         <SectionHeading
           title="EXPLORE"

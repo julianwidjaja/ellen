@@ -31,7 +31,7 @@ function FeaturedCard() {
 
 function FeaturedSection() {
   return (
-    <section className="flex flex-col items-center bg-[radial-gradient(ellipse_at_50%_26%,rgba(23,38,19,0.8),transparent_55%)] bg-[#101a0c] px-6 py-[145px] pb-[160px] max-[800px]:px-[22px] max-[800px]:py-[110px] max-[800px]:pb-[120px] max-[560px]:px-4 max-[560px]:py-[85px] max-[560px]:pb-[95px]" id="featured">
+    <section className="relative flex flex-col items-center bg-transparent px-6 py-[145px] pb-[160px] max-[800px]:px-[22px] max-[800px]:py-[110px] max-[800px]:pb-[120px] max-[560px]:px-4 max-[560px]:py-[85px] max-[560px]:pb-[95px]" id="featured">
       <SectionHeading
         title="FEATURED"
         script="stills"
