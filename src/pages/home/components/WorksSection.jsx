@@ -1,5 +1,4 @@
 import ImagePlaceholder from '../../../shared/components/ImagePlaceholder.jsx'
-import SectionHeading from '../../../shared/components/SectionHeading.jsx'
 import TextLink from '../../../shared/components/TextLink.jsx'
 import { featuredCopy, introCopy } from '../../../data/homePage.js'
 
@@ -31,13 +30,14 @@ function WorksSection() {
   return (
     <section className="relative border-t border-white/20 bg-transparent px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
       <div className="mb-[95px] grid grid-cols-2 items-center gap-x-[52px] max-[800px]:mb-[65px] max-[800px]:gap-5 max-[560px]:mb-12 max-[560px]:block">
-        <SectionHeading
-          title="EXPLORE"
-          script="my"
-          className="col-start-1 row-start-1 justify-self-start text-paper max-[560px]:inline-block"
-          titleClassName="text-[clamp(54px,6vw,84px)] max-[560px]:text-5xl"
-          scriptClassName="absolute -top-[0.16em] left-[4.2em] text-[0.7em] leading-none max-[560px]:left-[4.15em] max-[560px]:text-[0.65em]"
-        />
+        <div className="relative col-start-1 row-start-1 justify-self-start">
+          <h2 className="m-0 text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.9] tracking-[-0.065em] text-paper max-[560px]:text-5xl">
+            EXPLORE
+          </h2>
+          <span className="absolute -top-[0.16em] left-[4.2em] font-serif text-[0.7em] italic leading-none max-[560px]:left-[4.15em] max-[560px]:text-[0.65em]">
+            my
+          </span>
+        </div>
         <span className="col-start-1 row-start-2 ml-[2.25em] text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.82] tracking-[-0.065em] text-white/65 max-[560px]:my-[-2px] max-[560px]:mb-6 max-[560px]:ml-[1.5em] max-[560px]:block max-[560px]:text-5xl">
           WORKS
         </span>

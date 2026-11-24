@@ -1,6 +1,5 @@
 import ArrowIcon from '../../../shared/components/ArrowIcon.jsx'
 import ImagePlaceholder from '../../../shared/components/ImagePlaceholder.jsx'
-import SectionHeading from '../../../shared/components/SectionHeading.jsx'
 import TextLink from '../../../shared/components/TextLink.jsx'
 import { featuredCopy } from '../../../data/homePage.js'
 
@@ -32,13 +31,14 @@ function FeaturedCard() {
 function FeaturedSection() {
   return (
     <section className="relative flex flex-col items-center bg-transparent px-6 py-[145px] pb-[160px] max-[800px]:px-[22px] max-[800px]:py-[110px] max-[800px]:pb-[120px] max-[560px]:px-4 max-[560px]:py-[85px] max-[560px]:pb-[95px]" id="featured">
-      <SectionHeading
-        title="FEATURED"
-        script="stills"
-        className="mb-[145px] flex items-end gap-6 text-paper max-[800px]:mb-[100px] max-[560px]:mb-[78px] max-[560px]:gap-3"
-        titleClassName="text-[clamp(56px,6vw,88px)] max-[560px]:text-[clamp(42px,12vw,60px)]"
-        scriptClassName="mb-[-0.1em] text-[clamp(68px,7.3vw,107px)] italic leading-[0.9] max-[560px]:text-[clamp(48px,13vw,70px)]"
-      />
+      <div className="relative mb-[95px] w-fit -translate-x-[6vw] pb-[85px] text-paper max-[800px]:mb-[85px] max-[800px]:pb-[75px] max-[560px]:mb-[70px] max-[560px]:-translate-x-[7vw] max-[560px]:pb-[45px]">
+        <h2 className="m-0 font-agfatumc text-[85px] font-bold leading-[117%] tracking-[0em] max-[560px]:text-[clamp(42px,12vw,60px)]">
+          FEATURED
+        </h2>
+        <span className="absolute left-[78%] top-[0.78em] whitespace-nowrap font-beyong text-[94px] font-normal leading-[117%] tracking-[0em] max-[560px]:left-[70%] max-[560px]:text-[clamp(48px,13vw,70px)]">
+          stills
+        </span>
+      </div>
       <FeaturedCard />
       <nav className="mt-[55px] flex items-center gap-5 max-[560px]:mt-[34px] max-[560px]:gap-3" aria-label="Featured projects">
         <button className="inline-flex items-center gap-[7px] bg-transparent py-1 text-xs font-semibold text-paper max-[560px]:gap-1 max-[560px]:text-[10px]" type="button" aria-label="Previous featured project">
