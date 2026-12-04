@@ -1,16 +1,27 @@
 import ImagePlaceholder from '../../../shared/components/ImagePlaceholder.jsx'
 import TextLink from '../../../shared/components/TextLink.jsx'
-import { introCopy, worksIntroCopy } from '../../../data/homePage.js'
+import { worksIntroCopy } from '../../../data/homePage.js'
+import exploreImage from '../../../assets/explore.png'
 
-function ProjectCard({ category, variant = 'project', showImageIcon = false }) {
+function ProjectCard({ category, variant = 'project', image, showImageIcon = false }) {
   return (
     <article className="relative isolate flex min-h-[325px] items-center overflow-hidden rounded-xl bg-[#4a4a48] max-[800px]:min-h-[270px] max-[560px]:min-h-[230px] max-[560px]:rounded-[9px]">
       <div className="absolute inset-0 -z-10">
-        <ImagePlaceholder label={`${category} project`} variant={variant} className="h-full w-full" />
+        {image ? (
+          <>
+            <img src={image} alt={`${category} project`} className="h-full w-full object-cover" />
+            <div
+              className="pointer-events-none absolute inset-0"
+              aria-hidden="true"
+              style={{
+                background: 'radial-gradient(ellipse farthest-side at left center, rgba(0, 0, 0, 1) 0%, rgba(7, 7, 7, 0.99) 13%, rgba(9, 9, 9, 0.98) 24%, rgba(21, 21, 21, 0.96) 34%, rgba(33, 33, 33, 0.94) 43%, rgba(51, 51, 51, 0.9) 57%, rgba(77, 77, 77, 0.86) 73%, rgba(102, 102, 102, 0.81) 92%)',
+              }}
+            />
+          </>
+        ) : (
+          <ImagePlaceholder label={`${category} project`} variant={variant} className="h-full w-full" />
+        )}
       </div>
-      <span className="absolute -left-[5%] -top-[11%] -z-[1] select-none font-serif text-[clamp(160px,22vw,310px)] italic leading-none tracking-[-0.13em] text-black/50" aria-hidden="true">
-        sample
-      </span>
       <span className="relative ml-[62px] text-[34px] font-normal tracking-[-0.04em] text-white/70 max-[560px]:ml-6 max-[560px]:text-2xl">
         {category}
       </span>
@@ -48,7 +59,7 @@ function WorksSection() {
         </p>
       </div>
       <div className="grid gap-5 max-[560px]:gap-[13px]">
-        <ProjectCard category="MARLOWE" variant="project-featured" />
+        <ProjectCard category="MARLOWE" image={exploreImage} />
         <ProjectCard category="VFX" variant="project-secondary" showImageIcon />
         <ProjectCard category="CFX" variant="project-secondary" showImageIcon />
       </div>
