@@ -1,10 +1,10 @@
 import ImagePlaceholder from '../../../shared/components/ImagePlaceholder.jsx'
 import TextLink from '../../../shared/components/TextLink.jsx'
-import { featuredCopy, introCopy } from '../../../data/homePage.js'
+import { introCopy, worksIntroCopy } from '../../../data/homePage.js'
 
-function ProjectCard({ category, variant = 'project', description = false, className = '' }) {
+function ProjectCard({ category, variant = 'project', showImageIcon = false }) {
   return (
-    <article className={`relative isolate flex min-h-[325px] items-center overflow-hidden rounded-xl bg-[#4a4a48] max-[800px]:min-h-[270px] max-[560px]:min-h-[230px] max-[560px]:rounded-[9px] ${className}`}>
+    <article className="relative isolate flex min-h-[325px] items-center overflow-hidden rounded-xl bg-[#4a4a48] max-[800px]:min-h-[270px] max-[560px]:min-h-[230px] max-[560px]:rounded-[9px]">
       <div className="absolute inset-0 -z-10">
         <ImagePlaceholder label={`${category} project`} variant={variant} className="h-full w-full" />
       </div>
@@ -14,10 +14,12 @@ function ProjectCard({ category, variant = 'project', description = false, class
       <span className="relative ml-[62px] text-[34px] font-normal tracking-[-0.04em] text-white/70 max-[560px]:ml-6 max-[560px]:text-2xl">
         {category}
       </span>
-      {description && (
-        <p className="absolute bottom-[25px] left-[62px] m-0 w-[min(580px,62%)] text-[13px] leading-[1.4] text-white/75 max-[560px]:bottom-[43px] max-[560px]:left-6 max-[560px]:w-[calc(100%-48px)] max-[560px]:text-[10px]">
-          {featuredCopy}
-        </p>
+      {showImageIcon && (
+        <svg className="absolute left-[82%] top-1/2 h-5 w-5 -translate-y-1/2 text-black/80 max-[560px]:left-[76%] max-[560px]:h-[18px] max-[560px]:w-[18px]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="4.5" width="17" height="15" rx="2" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="9" cy="9" r="1.6" fill="currentColor" />
+          <path d="m5 17 4.5-4.5 3.2 3.2 2.2-2.2 4.1 4.1" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
+        </svg>
       )}
       <TextLink href="#contact" className="absolute bottom-[27px] right-[34px] max-[560px]:bottom-4 max-[560px]:right-[18px] max-[560px]:text-xs">
         view work
@@ -42,13 +44,13 @@ function WorksSection() {
           WORKS
         </span>
         <p className="col-start-2 row-span-2 row-start-1 m-0 max-w-[570px] justify-self-end text-sm leading-[1.45] text-white/75 max-[800px]:text-[13px] max-[560px]:text-xs">
-          {introCopy}
+          {worksIntroCopy}
         </p>
       </div>
       <div className="grid gap-5 max-[560px]:gap-[13px]">
-        <ProjectCard category="MARLOWE" variant="project-featured" description />
-        <ProjectCard category="VFX" variant="project-secondary" />
-        <ProjectCard category="CFX" variant="project-secondary" />
+        <ProjectCard category="MARLOWE" variant="project-featured" />
+        <ProjectCard category="VFX" variant="project-secondary" showImageIcon />
+        <ProjectCard category="CFX" variant="project-secondary" showImageIcon />
       </div>
     </section>
   )
