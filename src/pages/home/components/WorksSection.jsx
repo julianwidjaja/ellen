@@ -30,20 +30,20 @@ function ProjectCard({ category, variant = 'project', showImageIcon = false }) {
 
 function WorksSection() {
   return (
-    <section className="relative border-t border-white/20 bg-transparent px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
+    <section className="relative bg-transparent px-[6.2vw] pb-[130px] pt-[90px] max-[800px]:px-[5vw] max-[800px]:pb-[100px] max-[800px]:pt-[70px] max-[560px]:px-[18px] max-[560px]:pb-[78px] max-[560px]:pt-[60px]" id="works">
       <div className="mb-[95px] grid grid-cols-2 items-center gap-x-[52px] max-[800px]:mb-[65px] max-[800px]:gap-5 max-[560px]:mb-12 max-[560px]:block">
-        <div className="relative col-start-1 row-start-1 justify-self-start">
+        <div className="relative col-start-1 row-start-1 justify-self-start text-[clamp(54px,6vw,84px)] max-[560px]:text-5xl">
           <h2 className="m-0 text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.9] tracking-[-0.065em] text-paper max-[560px]:text-5xl">
             EXPLORE
           </h2>
-          <span className="absolute -top-[0.16em] left-[4.2em] font-serif text-[0.7em] italic leading-none max-[560px]:left-[4.15em] max-[560px]:text-[0.65em]">
+          <span className="absolute top-[0.25em] left-[6.5em] font-beyong text-[0.7em] leading-none max-[560px]:left-[6.2em] max-[560px]:text-[0.65em]">
             my
           </span>
         </div>
-        <span className="col-start-1 row-start-2 ml-[2.25em] text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.82] tracking-[-0.065em] text-white/65 max-[560px]:my-[-2px] max-[560px]:mb-6 max-[560px]:ml-[1.5em] max-[560px]:block max-[560px]:text-5xl">
+        <span className="col-start-1 row-start-2 ml-[2.1em] text-[clamp(54px,6vw,84px)] font-extrabold leading-[0.82] tracking-[-0.065em] text-white/65 max-[560px]:my-[-2px] max-[560px]:mb-6 max-[560px]:ml-[1.5em] max-[560px]:block max-[560px]:text-5xl">
           WORKS
         </span>
-        <p className="col-start-2 row-span-2 row-start-1 m-0 max-w-[570px] justify-self-end text-sm leading-[1.45] text-white/75 max-[800px]:text-[13px] max-[560px]:text-xs">
+        <p className="col-start-2 row-span-2 row-start-1 m-0 max-w-[570px] self-end justify-self-end font-apercu font-light text-sm leading-[1.45] text-white/75 max-[800px]:text-[13px] max-[560px]:text-xs">
           {worksIntroCopy}
         </p>
       </div>
