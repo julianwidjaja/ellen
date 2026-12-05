@@ -12,7 +12,7 @@ function AboutSection() {
         <p className="m-0 max-w-[520px] text-sm leading-[1.45] max-[800px]:text-[13px] max-[560px]:text-xs">
           {introCopy}
         </p>
-        <a className="mx-auto mt-12 flex w-fit items-center gap-2 text-base font-bold max-[560px]:mt-8 max-[560px]:text-sm" href="#contact">
+        <a className="ml-auto mt-12 flex w-fit items-center gap-2 text-base font-bold max-[560px]:mx-auto max-[560px]:mt-8 max-[560px]:text-sm" href="#contact">
           View Resume <ArrowIcon className="h-[15px] w-[15px]" />
         </a>
       </div>
