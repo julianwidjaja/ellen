@@ -1,5 +1,101 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "AGFatumC";
+  src: url("./assets/fonts/AGFatumC/AGFatumC Regular/AGFatumC Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AGFatumC";
+  src: url("./assets/fonts/AGFatumC/AGFatumC Italic/AGFatumC Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AGFatumC";
+  src: url("./assets/fonts/AGFatumC/AGFatumC Bold/AGFatumC Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AGFatumC";
+  src: url("./assets/fonts/AGFatumC/AGFatumC Bold Italic/AGFatumC Bold Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Coolvetica";
+  src: url("./assets/fonts/coolvetica/Coolvetica Rg.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Coolvetica";
+  src: url("./assets/fonts/coolvetica/Coolvetica Rg It.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_regular_pro.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_regular_italic_pro.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_medium_pro.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_medium_italic_pro.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_bold_pro.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apercu";
+  src: url("./assets/fonts/apercu/apercu_bold_italic_pro.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 @theme {
   --color-forest: #071306;
   --color-paper: #F0E9DB;
@@ -9,6 +105,18 @@
   --font-apercu: Apercu, Arial, Helvetica, sans-serif;
   --font-agfatumc: AGFatumC, Arial, Helvetica, sans-serif;
   --font-beyong: "BeyongPerfection-Ex2", cursive;
+}
+
+@theme inline {
+  --font-h1: var(--font-agfatumc);
+  --font-h2: var(--font-coolvetica);
+  --font-h3: var(--font-coolvetica);
+  --font-h4: var(--font-agfatumc);
+  --font-h5: var(--font-coolvetica);
+  --font-h6: var(--font-apercu);
+  --font-h7: var(--font-apercu);
+  --font-h8: var(--font-apercu);
+  --font-h9: var(--font-apercu);
 }
 
 @layer base {
