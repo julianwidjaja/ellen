@@ -97,9 +97,13 @@
 }
 
 @theme {
-  --color-forest: #071306;
+  --color-forest: #091503;
   --color-paper: #F0E9DB;
-  --color-ink: #172416;
+  --color-white: #FFFFFF;
+  --color-sage: #A9BAA9;
+  --color-moss: #657865;
+  --color-ink: #253125;
+  --color-bark: #4B3F2D;
   --font-sans: Coolvetica, Arial, Helvetica, sans-serif;
   --font-coolvetica: Coolvetica, Arial, Helvetica, sans-serif;
   --font-apercu: Apercu, Arial, Helvetica, sans-serif;
@@ -137,7 +141,7 @@
     min-width: 320px;
     min-height: 100vh;
     margin: 0;
-    color: #F0E9DB;
+    color: var(--color-paper);
     font-family: Coolvetica, Arial, Helvetica, sans-serif;
   }
 }
